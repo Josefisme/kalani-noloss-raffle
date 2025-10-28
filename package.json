@@ -9,5 +9,16 @@
     "dev:api": "(cd packages/api && PORT=3001 next dev)",
     "build:api": "(cd packages/api && next build)"
   },
-  "workspaces": ["packages/*"]
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "vite": "^5.4.21"
+  },
+  "dependencies": {
+    "@react-spring/web": "^10.0.3",
+    "@tanstack/react-query": "^5.90.5",
+    "odometer": "^0.4.8",
+    "workbox-window": "^7.3.0"
+  }
 }
